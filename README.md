@@ -82,16 +82,7 @@ I believe consistency and curiosity are the keys to growth.
 
 ---
 
-#  Currently Learning
 
-- Data Structures & Algorithms (DSA)
-- Web Development
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-
----
 
 
 
