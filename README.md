@@ -96,14 +96,6 @@ I believe consistency and curiosity are the keys to growth.
 
 ---
 
-# Soft Skills
-
-- Problem Solving
-- Teamwork
-- Quick Learner
-- Time Management
-- Communication
-- Adaptability
 
 ---
 
