@@ -27,34 +27,7 @@ I look forward to connecting with developers, innovators, and professionals who 
 ---
 
 
-#  GitHub Overall Stats
 
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Drashti-0&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-<!-- GitHub Stats -->
-
-
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=Drashti-0&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-  />
-</p>
-
-<!-- GitHub Streak -->
-
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com/?user=Drashti-0&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
 
 <!-- Top Languages -->
 
