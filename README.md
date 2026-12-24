@@ -15,13 +15,15 @@
 
 # About Me
 
-I'm currently pursuing my degree in **Computer Science Engineering**.
+I am a Computer Science Engineering student with a keen interest in technology, innovation, and problem-solving.
 
-I’ve learned **C Programming** and **C++ Programming**.  
+Currently, I am exploring Artificial Intelligence and Machine Learning, driven by curiosity about how emerging technologies can address real-world challenges.
 
-My goal is to become a strong problem solver and explore **Development & DSA**.
+I enjoy participating in hackathons, collaborating with teams, and transforming ideas into practical solutions. Being part of SSIP and Smart India Hackathon (SIH) shortlisted projects has given me valuable exposure to innovation and collaborative problem-solving.
 
-I believe consistency and curiosity are the keys to growth.
+I believe in learning by doing, embracing challenges, and continuously developing my technical and professional skills.
+
+I look forward to connecting with developers, innovators, and professionals who are passionate about technology and building meaningful solutions.
 
  
   
