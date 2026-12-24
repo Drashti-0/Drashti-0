@@ -47,13 +47,15 @@ I look forward to connecting with developers, innovators, and professionals who 
 
 
 
-#  Achievements
+# Achievements
 
--  CodeAlpha Internship 
--  Consistent GitHub Contribution Streak
--  Active Learner in Web Development & DSA
--  Smart India Hackathon (SIH) Internal Round Selected
--  HackerRank Problem Solver
+- CodeAlpha Internship
+- Cognifyz Technologies – Python Development Internship
+- SSIP Grant Approved – ₹35,000 Funding
+- Consistent GitHub Contribution Streak
+- Active Learner in Web Development & DSA
+- Smart India Hackathon (SIH) Internal Round Selected
+- HackerRank Problem Solver
 
 ---
 
